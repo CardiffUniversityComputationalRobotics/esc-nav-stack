@@ -147,7 +147,8 @@ WorldModeler::WorldModeler()
       RCLCPP_WARN(this->get_logger(), "Cannot find tf from %s to %s: %s",
                   robot_frame_.c_str(), point_cloud_frame_.c_str(), ex.what());
     }
-    if (count > 10)
+
+    if (count > 60)
     {
       RCLCPP_ERROR(this->get_logger(), "No transform found. Aborting...");
       exit(-1);
