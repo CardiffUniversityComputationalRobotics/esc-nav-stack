@@ -112,7 +112,7 @@ This 3D map is combined in a multilayer GridMap with the position of the social 
 
 The name of the subscribers' topics are just defined as an example, but they may be configured using the parameters defined before.
 
-- /pedsim_simulator/simulated_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/noetic-devel/pedsim_msgs/msg/AgentStates.msg))
+- /pedsim_simulator/simulated_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/HEAD/pedsim_msgs/msg/AgentStates.msg))
 
   Position, orientation, velocity and other states of the social agents.
 
@@ -132,7 +132,7 @@ The name of the publishers' topics are just defined as an example, but they may 
 
   Visual representation of the 3D map created.
 
-- /esc_move_base_mapping/relevant_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/noetic-devel/pedsim_msgs/msg/AgentStates.msg))
+- /esc_move_base_mapping/relevant_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/HEAD/pedsim_msgs/msg/AgentStates.msg))
 
   If parameter `social_relevance_validity_checking` is `true`, then only the filtered relevant agents are published. Otherwise, all agents are re-published.
 
@@ -245,7 +245,7 @@ The name of the subscribers' topics are just defined as an example, but they may
 
   Robot odometry.
 
-- /esc_move_base_mapping/relevant_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/noetic-devel/pedsim_msgs/msg/AgentStates.msg))
+- /esc_move_base_mapping/relevant_agents ([pedsim_msgs/AgentStates](https://github.com/CardiffUniversityComputationalRobotics/pedsim_ros/blob/HEAD/pedsim_msgs/msg/AgentStates.msg))
 
   Agents considered by the mapping module.
 
@@ -255,7 +255,7 @@ The name of the subscribers' topics are just defined as an example, but they may
 
 The name of the publishers' topics are just defined as an example, but they may be configured using the parameters defined before.
 
-- /esc_move_base_planner/esc_move_base_solution_path ([esc_move_base_msgs/Path2D](https://github.com/CardiffUniversityComputationalRobotics/esc-nav-stack/blob/world_modeling/esc_move_base_msgs/msg/Path2D.msg))
+- /esc_move_base_planner/esc_move_base_solution_path ([esc_move_base_msgs/Path2D](esc_move_base_msgs/msg/Path2D.msg))
 
   Solution path found by the planner. It is passed to the control module.
 
@@ -277,7 +277,7 @@ The name of the publishers' topics are just defined as an example, but they may 
 
 ### Actions
 
-- `/goto_action` ([esc_move_base_msgs/GoTo2D](https://github.com/CardiffUniversityComputationalRobotics/esc-nav-stack/blob/world_modeling/esc_move_base_msgs/action/Goto2D.action))
+- `/goto_action` ([esc_move_base_msgs/GoTo2D](esc_move_base_msgs/action/Goto2D.action))
 
   Action to request navigation query. The name of the action server depends on the parameter `goto_action`.
 
@@ -321,7 +321,7 @@ This module is in charge of sending the velocities to the robot according to the
 
 The name of the subscribers' topics are just defined as an example, but they may be configured using the parameters defined before.
 
-- /esc_move_base_planner/esc_move_base_solution_path ([esc_move_base_msgs/Path2D](https://github.com/CardiffUniversityComputationalRobotics/esc-nav-stack/blob/world_modeling/esc_move_base_msgs/msg/Path2D.msg))
+- /esc_move_base_planner/esc_move_base_solution_path ([esc_move_base_msgs/Path2D](esc_move_base_msgs/msg/Path2D.msg))
 - /pepper/odom_groundtruth ([nav_msgs/Odometry](http://docs.ros.org/en/noetic/api/nav_msgs/html/msg/Odometry.html))
 
 ### Publishers
